@@ -1,0 +1,33 @@
+@use "./style/vars" as *;
+@use "./style/button";
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+    width: 100%;
+    background-color: $bg;
+    color: $text;
+    font-family: $font;
+}
+
+.highlight {
+    color: $accent;
+}
+
+.score-high {
+    color: $low;
+}
+
+.score-mid {
+    color: $medium;
+}
+
+.score-low {
+    color: $high;
+}

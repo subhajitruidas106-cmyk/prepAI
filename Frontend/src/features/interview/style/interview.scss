@@ -1,0 +1,217 @@
+@use "../../../style/vars" as *;
+
+.interview-page {
+    min-height: 100vh;
+    padding: 1.5rem;
+}
+
+.interview-layout {
+    display: flex;
+    max-width: 1200px;
+    min-height: calc(100vh - 3rem);
+    margin: 0 auto;
+    background-color: $card;
+    border: 1px solid $border;
+    border-radius: 0.75rem;
+}
+
+.side-nav {
+    width: 200px;
+    flex-shrink: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 1.5rem 1rem;
+    border-right: 1px solid $border;
+
+    .nav-title {
+        margin-bottom: 0.75rem;
+        padding: 0 0.75rem;
+        font-size: 0.75rem;
+        text-transform: uppercase;
+        letter-spacing: 0.06em;
+        color: $muted;
+    }
+
+    .nav-btn {
+        display: block;
+        width: 100%;
+        margin-bottom: 0.25rem;
+        padding: 0.6rem 0.75rem;
+        background: none;
+        border: none;
+        border-radius: 0.4rem;
+        text-align: left;
+        font-size: 0.9rem;
+        color: $muted;
+        cursor: pointer;
+
+        &:hover {
+            background-color: $panel;
+            color: $text;
+        }
+
+        &.active {
+            background-color: $panel;
+            color: $accent;
+        }
+    }
+}
+
+.content {
+    flex: 1;
+    min-width: 0;
+    padding: 1.5rem 2rem;
+}
+
+.content-head {
+    display: flex;
+    align-items: baseline;
+    gap: 0.75rem;
+    margin-bottom: 1.25rem;
+    padding-bottom: 0.75rem;
+    border-bottom: 1px solid $border;
+
+    h2 {
+        font-size: 1.1rem;
+    }
+
+    span {
+        font-size: 0.85rem;
+        color: $muted;
+    }
+}
+
+.question {
+    margin-bottom: 0.75rem;
+    background-color: $panel;
+    border: 1px solid $border;
+    border-radius: 0.5rem;
+
+    .question-head {
+        display: flex;
+        align-items: flex-start;
+        gap: 0.75rem;
+        padding: 0.9rem 1rem;
+        cursor: pointer;
+
+        .num {
+            flex-shrink: 0;
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: $accent;
+        }
+
+        p {
+            flex: 1;
+            font-size: 0.95rem;
+            line-height: 1.5;
+        }
+
+        .toggle {
+            color: $muted;
+        }
+    }
+
+    .question-body {
+        padding: 0 1rem 1rem;
+        border-top: 1px solid $border;
+
+        h4 {
+            margin: 0.75rem 0 0.25rem;
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: $accent;
+        }
+
+        p {
+            font-size: 0.875rem;
+            line-height: 1.6;
+            color: $soft;
+        }
+    }
+}
+
+.plan-day {
+    margin-bottom: 1rem;
+    padding: 0.25rem 0 0.25rem 1rem;
+    border-left: 2px solid $border;
+
+    h3 {
+        margin-bottom: 0.4rem;
+        font-size: 0.95rem;
+    }
+
+    .day-tag {
+        margin-right: 0.5rem;
+        color: $accent;
+    }
+
+    ul {
+        padding-left: 1.1rem;
+        font-size: 0.875rem;
+        line-height: 1.7;
+        color: $soft;
+    }
+}
+
+.sidebar {
+    width: 220px;
+    flex-shrink: 0;
+    padding: 1.5rem 1.25rem;
+    border-left: 1px solid $border;
+
+    h3 {
+        margin-bottom: 0.75rem;
+        font-size: 0.75rem;
+        text-transform: uppercase;
+        letter-spacing: 0.06em;
+        color: $muted;
+    }
+}
+
+.score-ring {
+    width: 90px;
+    height: 90px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 1.5rem;
+    border: 4px solid currentColor;
+    border-radius: 50%;
+
+    span {
+        font-size: 1.4rem;
+        font-weight: 700;
+        color: $text;
+    }
+}
+
+.gap-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.gap {
+    padding: 0.25rem 0.6rem;
+    border: 1px solid currentColor;
+    border-radius: 0.35rem;
+    font-size: 0.8rem;
+
+    &.gap-high {
+        color: $high;
+        background-color: rgba($high, 0.1);
+    }
+
+    &.gap-medium {
+        color: $medium;
+        background-color: rgba($medium, 0.1);
+    }
+
+    &.gap-low {
+        color: $low;
+        background-color: rgba($low, 0.1);
+    }
+}
